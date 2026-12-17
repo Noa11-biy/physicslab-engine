@@ -20,10 +20,11 @@
   <b><a href="../../releases/latest">Download</a></b> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="RELEASE-NOTES-1.0.2.md">Release notes</a> ·
+  <a href="https://noa11-biy.github.io/physicslab-engine/bug-en.html">Report a bug</a> ·
   <a href="README.md">Français</a>
 </p>
 
-![The home screen and its tutorials](images/home.png)
+![The home screen and its tutorials](images/en/home.png)
 
 ## Features
 
@@ -32,12 +33,12 @@
 - **Measurement**: live curves while the scene runs, adjustable simulation speed.
 - **Scripting**: C#, Lua or block graphs, with a built-in console.
 - **Export**: turn a scene into a standalone program.
-- **34 guided tutorials**, each checking a measurement against its formula.
+- **Guided tutorials**, each checking a measurement against its formula.
 - **Interactive periodic table**, French or English interface, dark or light theme.
 
 | Interference | Flow | Periodic table |
 |:---:|:---:|:---:|
-| ![Young's slits](images/waves.png) | ![Wake behind a cylinder](images/fluid.png) | ![Iron](images/table.png) |
+| ![Young's slits](images/en/waves.png) | ![Wake behind a cylinder](images/en/fluid.png) | ![Iron](images/en/table.png) |
 
 ## Installation
 

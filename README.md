@@ -20,6 +20,7 @@
   <b><a href="../../releases/latest">Télécharger</a></b> ·
   <a href="#premiers-pas">Premiers pas</a> ·
   <a href="RELEASE-NOTES-1.0.2.md">Notes de version</a> ·
+  <a href="https://noa11-biy.github.io/physicslab-engine/bug.html">Signaler un bug</a> ·
   <a href="README.en.md">English</a>
 </p>
 
@@ -32,7 +33,7 @@
 - **Mesure** : courbes en direct pendant la lecture, vitesse de simulation réglable.
 - **Scripts** : comportements en C#, en Lua ou en graphes de blocs, avec console intégrée.
 - **Export** : une scène devient un programme autonome.
-- **34 tutoriels guidés**, qui confrontent chacun une mesure à sa formule.
+- **Tutoriels guidés**, qui confrontent chacun une mesure à sa formule.
 - **Tableau périodique** interactif, interface en français ou en anglais, thème sombre ou clair.
 
 | Interférences | Écoulement | Tableau périodique |

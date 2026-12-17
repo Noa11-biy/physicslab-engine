@@ -1,0 +1,53 @@
+name: Signaler un bug / Report a bug
+description: Quelque chose ne fonctionne pas comme prévu / Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce rapport est **public** : n'y mettez ni nom, ni adresse, ni chemin de dossier personnel.
+        Pour une faille de sécurité, utilisez l'onglet **Security** du dépôt.
+
+        This report is **public**: do not include names, addresses or personal folder paths.
+        For a security vulnerability, use the repository's **Security** tab.
+  - type: input
+    id: version
+    attributes:
+      label: Version de PhysicsLab Engine / Version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: "Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Carte graphique / Graphics card
+      placeholder: "Intel UHD, NVIDIA RTX 3050..."
+  - type: textarea
+    id: what
+    attributes:
+      label: Ce qui s'est passé / What happened
+      description: Ce que vous attendiez, et ce que vous avez vu. / What you expected, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Captures, scène ou message de la console / Screenshots, scene or console message
+      description: Vous pouvez glisser des fichiers ici. / You can drag files here.

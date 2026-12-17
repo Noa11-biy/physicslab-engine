@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  
+  <script src="lang.js?v=6152c89b"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a security vulnerability, PhysicsLab Engine</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css?v=c29cfcf0">
+</head>
+<body>
+  <header class="wrap">
+    <a class="name" href="en.html"><img src="images/logo.png" alt="" width="36" height="36">PhysicsLab Engine</a>
+    <nav><a href="securite.html" lang="fr">Français</a></nav>
+  </header>
+  <main class="wrap legal">
+    <h1>Report a security vulnerability</h1>
+    <h2>When to use this page</h2>
+    <p>A security vulnerability lets someone harm a user: for example, a project or file that runs code without consent, or a download that differs from the published one.</p>
+    <p>For a crash, a wrong result or a display problem, <a href="bug-en.html">report a bug</a> instead.</p>
+    <h2>How to report</h2>
+    <p><strong>Do not describe the vulnerability publicly.</strong> Use <a href="https://github.com/Noa11-biy/physicslab-engine/security/advisories/new">GitHub's private form</a> (a GitHub account is required).</p>
+    <p>Without a GitHub account, use the form below or write to <a href="mailto:physicslab.engine@outlook.com">physicslab.engine@outlook.com</a>.</p>
+    <h2>What to include</h2>
+<ul><li>the versions of PhysicsLab Engine and Windows;</li><li>the steps to reproduce the problem;</li><li>what a malicious person could do with it;</li><li>the file involved, if any.</li></ul>
+    <h2>What happens next</h2>
+    <p>The report is read and handled as soon as possible. Please allow time for a fix before talking about it.</p>
+    <p>Only try the vulnerability on your own computer and your own files.</p>
+    <h2>Send a report</h2>
+    
+    <form id="report" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="c94169fd-b997-4556-b702-100f9f9305b0">
+      <input type="hidden" name="subject" value="PhysicsLab Engine : FAILLE DE SECURITE">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>PhysicsLab Engine version<input name="version" required maxlength="20"></label>
+      <label>Windows version<input name="windows" required maxlength="60" placeholder="Windows 11"></label>
+      <label>The vulnerability<small>What happens, and what a malicious person could do with it.</small><textarea name="what" required rows="6" maxlength="4000"></textarea></label>
+      <label>Steps to reproduce<textarea name="steps" required rows="4" maxlength="4000"></textarea></label>
+      <label>Your e-mail address (optional)<small>Without it, we cannot answer you.</small><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+      <p class="note">This form is forwarded by Web3Forms, a third-party service, to the project's mailbox. It is not end-to-end encrypted: for a serious vulnerability, prefer GitHub's private form. <a href="privacy.html">Privacy policy</a></p>
+      <button class="download" type="submit"><span>Send the report</span></button>
+      <p id="status" role="status" data-sending="Sending…" data-sent="Thank you, your report has been sent." data-failed="Sending failed. Your answers are still here: try again, or use GitHub."></p>
+    </form>
+  </main>
+  <script src="bug.js?v=00ff1762"></script>
+</body>
+</html>

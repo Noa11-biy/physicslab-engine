@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <link rel="alternate" hreflang="en" href="security.html">
+  <script src="lang.js?v=6152c89b"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signaler une faille de sécurité, PhysicsLab Engine</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css?v=c29cfcf0">
+</head>
+<body>
+  <header class="wrap">
+    <a class="name" href="index.html"><img src="images/logo.png" alt="" width="36" height="36">PhysicsLab Engine</a>
+    <nav><a href="security.html" lang="en">English</a></nav>
+  </header>
+  <main class="wrap legal">
+    <h1>Signaler une faille de sécurité</h1>
+    <h2>Quand utiliser cette page</h2>
+    <p>Une faille de sécurité permet à quelqu'un de nuire à un utilisateur : par exemple, un projet ou un fichier qui exécute du code sans accord, ou un téléchargement qui ne correspond pas à celui publié.</p>
+    <p>Pour un plantage, un calcul faux ou un problème d'affichage, <a href="bug.html">signalez un bug</a>.</p>
+    <h2>Comment signaler</h2>
+    <p><strong>Ne décrivez pas la faille publiquement.</strong> Utilisez le <a href="https://github.com/Noa11-biy/physicslab-engine/security/advisories/new">formulaire privé de GitHub</a> (un compte GitHub est nécessaire).</p>
+    <p>Sans compte GitHub, utilisez le formulaire ci-dessous ou écrivez à <a href="mailto:physicslab.engine@outlook.com">physicslab.engine@outlook.com</a>.</p>
+    <h2>Ce qu'il faut indiquer</h2>
+<ul><li>la version de PhysicsLab Engine et de Windows ;</li><li>les étapes pour reproduire le problème ;</li><li>ce qu'une personne malveillante pourrait en faire ;</li><li>le fichier en cause, s'il y en a un.</li></ul>
+    <h2>Ensuite</h2>
+    <p>Le rapport est lu et traité dès que possible. Laissez le temps de publier une correction avant d'en parler.</p>
+    <p>N'essayez la faille que sur votre propre ordinateur et vos propres fichiers.</p>
+    <h2>Envoyer un signalement</h2>
+    
+    <form id="report" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="c94169fd-b997-4556-b702-100f9f9305b0">
+      <input type="hidden" name="subject" value="PhysicsLab Engine : FAILLE DE SECURITE">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Version de PhysicsLab Engine<input name="version" required maxlength="20"></label>
+      <label>Version de Windows<input name="windows" required maxlength="60" placeholder="Windows 11"></label>
+      <label>La faille<small>Ce qui se passe, et ce qu'une personne malveillante pourrait en faire.</small><textarea name="what" required rows="6" maxlength="4000"></textarea></label>
+      <label>Étapes pour reproduire<textarea name="steps" required rows="4" maxlength="4000"></textarea></label>
+      <label>Votre adresse e-mail (facultatif)<small>Sans elle, nous ne pourrons pas vous répondre.</small><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+      <p class="note">Ce formulaire est transmis par Web3Forms, un service tiers, à la boîte e-mail du projet. Il n'est pas chiffré de bout en bout : pour une faille grave, préférez le formulaire privé de GitHub. <a href="confidentialite.html">Politique de confidentialité</a></p>
+      <button class="download" type="submit"><span>Envoyer le signalement</span></button>
+      <p id="status" role="status" data-sending="Envoi en cours…" data-sent="Merci, votre signalement est envoyé." data-failed="L'envoi a échoué. Vos réponses sont conservées : réessayez, ou utilisez GitHub."></p>
+    </form>
+  </main>
+  <script src="bug.js?v=00ff1762"></script>
+</body>
+</html>

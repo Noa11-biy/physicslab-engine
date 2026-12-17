@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- la seule page qui envoie quelque chose : à Web3Forms, et nulle part ailleurs -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  
+  <script src="lang.js?v=6152c89b"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a bug, PhysicsLab Engine</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css?v=c29cfcf0">
+</head>
+<body>
+  <header class="wrap">
+    <a class="name" href="en.html"><img src="images/logo.png" alt="" width="36" height="36">PhysicsLab Engine</a>
+    <nav><a href="bug.html" lang="fr">Français</a></nav>
+  </header>
+  <main class="wrap form-page">
+    <h1>Report a bug</h1>
+    <p>Describe what happened. For a security vulnerability, use the private form instead.</p>
+    
+    <form id="report" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="c94169fd-b997-4556-b702-100f9f9305b0">
+      <input type="hidden" name="subject" value="PhysicsLab Engine : bug">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>PhysicsLab Engine version<input name="version" required maxlength="20"></label>
+      <label>Windows version<input name="windows" required maxlength="60" placeholder="Windows 11"></label>
+      <label>Graphics card (optional)<input name="gpu" maxlength="80"></label>
+      <label>What happened<small>What you expected, and what you saw.</small><textarea name="what" required rows="6" maxlength="4000"></textarea></label>
+      <label>Steps to reproduce (optional)<textarea name="steps" rows="4" maxlength="4000"></textarea></label>
+      <label>Your e-mail address (optional)<small>Only used to answer you about this report.</small><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+      <h2>Your data</h2>
+      <p class="note">The content of this form is forwarded by the Web3Forms service (servers in the United States) to the project's mailbox, and is used only to fix the software. Web3Forms states that it does not store messages; its technical logs are deleted every two months. Do not include anything confidential. To have your report deleted, reply to us by e-mail. <a href="privacy.html">Privacy policy</a></p>
+      <button class="download" type="submit"><span>Send the report</span></button>
+      <p id="status" role="status" data-sending="Sending…" data-sent="Thank you, your report has been sent." data-failed="Sending failed. Your answers are still here: try again, or use GitHub."></p>
+    </form>
+    <p><a href="https://github.com/Noa11-biy/physicslab-engine/issues/new?template=bug.yml">Report on GitHub (public, account required)</a></p>
+    <p><a href="security.html">Report a security vulnerability (private)</a></p>
+  </main>
+  <script src="bug.js?v=00ff1762"></script>
+</body>
+</html>
