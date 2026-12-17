@@ -1,0 +1,39 @@
+PhysicsLab Engine — licence d'utilisation
+Copyright (c) 2026 Undermania. Tous droits réservés.
+
+Le logiciel est gratuit.
+
+Tu peux :
+  - l'installer et l'utiliser librement, chez toi, en classe ou ailleurs ;
+  - partager le fichier d'origine (installeur ou zip portable), sans le modifier et sans le faire payer ;
+  - partager gratuitement les scènes, les scripts et les jeux exportés que tu crées avec lui. Ce que tu crées reste à toi.
+
+Tu ne peux pas, sans accord écrit de l'auteur :
+  - vendre le logiciel, ni un jeu exporté qui le contient ;
+  - le modifier, le désassembler pour le redistribuer, ou le publier sous un autre nom.
+
+Les composants tiers gardent leurs propres licences (dossiers « licenses » et « assets/fonts »).
+
+Le logiciel est fourni « tel quel », sans aucune garantie. L'auteur n'est pas responsable des dommages liés à son usage,
+dans les limites permises par la loi. Vérifie les résultats avant de t'en servir pour autre chose qu'apprendre.
+
+---
+
+PhysicsLab Engine — licence (English)
+Copyright (c) 2026 Undermania. All rights reserved.
+
+The software is free of charge.
+
+You may:
+  - install and use it freely, at home, in class or anywhere else;
+  - share the original file (installer or portable zip), unmodified and free of charge;
+  - share for free the scenes, scripts and exported games you create with it. What you create stays yours.
+
+You may not, without the author's written permission:
+  - sell the software, or an exported game that contains it;
+  - modify it, disassemble it in order to redistribute it, or publish it under another name.
+
+Third-party components keep their own licences (folders "licenses" and "assets/fonts").
+
+The software is provided "as is", without warranty of any kind. To the extent the law allows, the author is not liable
+for damages arising from its use.
