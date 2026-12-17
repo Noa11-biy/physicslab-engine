@@ -2,12 +2,12 @@
 
 ## Signaler une faille
 
-N'ouvre pas d'issue publique. Sur la page GitHub de téléchargement, onglet **Security**, bouton **Report a vulnerability** :
-le rapport reste privé. Indique la version, ce qu'il faut faire pour reproduire, et le fichier piégé s'il y en a un.
+N'ouvrez pas d'issue publique. Sur la page GitHub de téléchargement, onglet **Security**, bouton **Report a vulnerability** :
+le rapport reste privé. Indiquez la version, les étapes pour reproduire et, le cas échéant, le fichier en cause.
 
 ## Vérifier le téléchargement
 
-Compare l'empreinte du fichier reçu à celle de `SHA256SUMS.txt`, publiée avec chaque version :
+Comparez l'empreinte du fichier reçu à celle de `SHA256SUMS.txt`, publiée avec chaque version :
 
 ```powershell
 Get-FileHash .\PhysicsLabEngine-1.0.0-setup.exe -Algorithm SHA256
@@ -15,8 +15,8 @@ Get-FileHash .\PhysicsLabEngine-1.0.0-setup.exe -Algorithm SHA256
 
 ## À savoir
 
-Un projet peut contenir du code C#. Le moteur ne l'exécute qu'après ton accord (« Faire confiance à ce projet ? »),
-et ce code a alors **tous tes droits**. N'accepte que si tu sais d'où vient le projet.
+Un projet peut contenir du code C#. L'application ne l'exécute qu'après votre accord (« Faire confiance à ce projet ? »),
+et ce code dispose alors des **mêmes droits que vous**. N'acceptez que si vous connaissez l'origine du projet.
 
 ## Reporting a vulnerability
 
