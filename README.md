@@ -1,6 +1,6 @@
 # PhysicsLab Engine
 
-Un éditeur et moteur de physique pour voir et manipuler les phénomènes en 3D, du collège à l'université.
+Un éditeur et moteur de physique pour voir et manipuler les phénomènes en 3D.
 Gratuit, en français et en anglais.
 
 ![Écran d'accueil : les tutoriels rangés par domaine](images/home.png)
