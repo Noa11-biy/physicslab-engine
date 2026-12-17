@@ -10,7 +10,7 @@ le rapport reste privé. Indiquez la version, les étapes pour reproduire et, le
 Comparez l'empreinte du fichier reçu à celle de `SHA256SUMS.txt`, publiée avec chaque version :
 
 ```powershell
-Get-FileHash .\PhysicsLabEngine-1.0.2-setup.exe -Algorithm SHA256
+Get-FileHash .\PhysicsLabEngine-1.1.0-setup.exe -Algorithm SHA256
 ```
 
 ## À savoir
