@@ -19,7 +19,7 @@
 <p align="center">
   <b><a href="../../releases/latest">Download</a></b> ·
   <a href="#getting-started">Getting started</a> ·
-  <a href="RELEASE-NOTES-1.1.0.md">Release notes</a> ·
+  <a href="RELEASE-NOTES-1.2.0.md">Release notes</a> ·
   <a href="https://noa11-biy.github.io/physicslab-engine/bug-en.html">Report a bug</a> ·
   <a href="README.md">Français</a>
 </p>
@@ -53,7 +53,7 @@ The application is not signed, so Windows may show "Windows protected your PC".
 After checking the file's hash, choose **More info**, then **Run anyway**.
 
 ```powershell
-Get-FileHash .\PhysicsLabEngine-1.1.0-setup.exe -Algorithm SHA256
+Get-FileHash .\PhysicsLabEngine-1.2.0-setup.exe -Algorithm SHA256
 ```
 
 The value must match the one published in `SHA256SUMS.txt`.
