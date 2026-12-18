@@ -95,14 +95,14 @@ button.zoom { display: block; width: 100%; padding: 0; border: 0; background: no
 button.zoom:hover { transform: translateY(-3px); }
 .showcase video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 8px; border: 1px solid var(--line); }
 .motion { background: none; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font: inherit; font-size: .9375rem; padding: .35rem .8rem; cursor: pointer; }
-#faq details { margin: 0; background: var(--surface); border-radius: 8px; padding: .85rem 1.1rem; color: var(--ink); }
+#faq details, .legal details { margin: 0; background: var(--surface); border-radius: 8px; padding: .85rem 1.1rem; color: var(--ink); }
 .narrow { max-width: 48rem; }
-#faq details { margin-bottom: .5rem; }
-#faq details p { margin: .6rem 0 0; color: var(--muted); }
+#faq details, .legal details { margin-bottom: .5rem; }
+#faq details p, .legal details p { margin: .6rem 0 0; color: var(--muted); }
 h2.history { margin-top: 4rem; }
-#faq summary strong { font-weight: 500; margin-right: .5rem; }
-#faq details .date { font-size: .875rem; margin-bottom: .25rem; }
-#faq ul { margin: 0 0 .75rem; padding-left: 1.25rem; }
+#faq summary strong, .legal summary strong { font-weight: 500; margin-right: .5rem; }
+#faq details .date, .legal details .date { font-size: .875rem; margin-bottom: .25rem; }
+#faq ul, .legal details ul { margin: 0 0 .75rem; padding-left: 1.25rem; }\n.all-versions { margin-top: 1rem; }
 dialog { padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--page); color: var(--ink); width: min(94vw, 90rem); max-height: 94vh; }
 dialog::backdrop { background: rgb(0 0 0 / .8); }
 dialog img, dialog video { display: block; width: 100%; height: auto; max-height: 84vh; object-fit: contain; }
