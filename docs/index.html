@@ -29,9 +29,9 @@
     <div class="intro wrap">
       <h1>Simulez la physique en 3D, mesures à l'appui</h1>
       <p>PhysicsLab Engine réunit un éditeur de scènes et un moteur de calcul écrit pour le projet. Chaque tutoriel confronte ses résultats à une formule connue.</p>
-      <a class="download" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.0/PhysicsLabEngine-1.2.0-setup.exe"><span>Télécharger pour Windows</span><span class="version">1.2.0</span></a>
-      <p class="note">Gratuit pour Windows 10 et 11. Installeur de 5,3 Mo. <a href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.0/PhysicsLabEngine-1.2.0-portable.zip">Version portable</a></p>
-      <p class="note">Le fond est une cuve à ondes calculée dans votre navigateur : vous pouvez déplacer les deux sources.</p>
+      <a class="download" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.1/PhysicsLabEngine-1.2.1-setup.exe"><span>Télécharger pour Windows</span><span class="version">1.2.1</span></a>
+      <p class="note">Gratuit pour Windows 10 et 11. Installeur de 5,3 Mo. <a href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.1/PhysicsLabEngine-1.2.1-portable.zip">Version portable</a></p>
+      <p class="note">Ce fond est une vraie simulation de cuve à ondes, calculée dans votre navigateur. Les deux sources se déplacent à la souris.</p>
       <button class="motion" type="button" data-pause="Mettre les animations en pause" data-play="Lancer les animations">Mettre les animations en pause</button>
     </div>
   </div>
@@ -80,18 +80,18 @@
         <div class="panel">
           <h3>Installeur</h3>
           <p>Installation sur le poste, sans droits administrateur.</p>
-          <a class="download small" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.0/PhysicsLabEngine-1.2.0-setup.exe"><span>Télécharger pour Windows</span><span class="version">5,3 Mo</span></a>
+          <a class="download small" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.1/PhysicsLabEngine-1.2.1-setup.exe"><span>Télécharger pour Windows</span><span class="version">5,3 Mo</span></a>
         </div>
         <div class="panel">
           <h3>Version portable</h3>
           <p>Sans installation : décompressez l'archive et lancez PhysicsLabEngine.exe.</p>
-          <a class="download small quiet" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.0/PhysicsLabEngine-1.2.0-portable.zip"><span>Version portable</span><span class="version">4,5 Mo</span></a>
+          <a class="download small quiet" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.2.1/PhysicsLabEngine-1.2.1-portable.zip"><span>Version portable</span><span class="version">4,5 Mo</span></a>
         </div>
       </div>
       <details>
         <summary>Empreintes SHA-256</summary>
-        <p>setup.exe<br><code>511831edb44b69f3424f3ca097a140c42771d5cc60ae9f94e3ac8e7ac39b3b66</code></p>
-        <p>portable.zip<br><code>9605c45d0581da856282f22a8065018c8ae79dd04d3bd73b8bacef281a167262</code></p>
+        <p>setup.exe<br><code>a5b4a2230f72b39c1cae63f9a0211a6efce161a0cf12e3337307867485a8b9e3</code></p>
+        <p>portable.zip<br><code>b221aa3d684a60bed74ebfd5c9c48439675996e6d803a3d84c346b1d26c34545</code></p>
       </details>
       <div class="choices">
         <div>
@@ -111,13 +111,13 @@
           <tr><th scope="row">Scripts C#</th><td>SDK .NET 10, facultatif, également requis par les tutoriels en C#</td></tr>
           </table>
           <h3>Les projets reçus</h3>
-          <p>Un projet peut contenir du code C#. L'application ne l'exécute qu'après votre accord, et ce code dispose alors des mêmes droits que vous.</p>
+          <p>Un projet reçu peut contenir du code C#, qui s'exécute avec vos droits d'utilisateur. Le moteur demande votre accord avant de le lancer : ne l'accordez qu'à un projet dont vous connaissez l'auteur.</p>
         </div>
       </div>
     </section>
     <section class="wrap narrow" id="faq">
       <h2>Questions fréquentes</h2>
-      <details><summary>L'application est-elle gratuite ?</summary><p>Oui. Elle ne peut pas être revendue, pas plus que les jeux exportés qui la contiennent. Vos scènes et vos scripts restent à vous.</p></details>
+      <details><summary>L'application est-elle gratuite ?</summary><p>Oui. La seule restriction est la revente, du moteur comme des jeux exportés qui l'embarquent. Vos scènes et vos scripts vous appartiennent.</p></details>
       <details><summary>Puis-je l'utiliser en classe ou au travail ?</summary><p>Oui, à titre personnel, scolaire ou professionnel.</p></details>
       <details><summary>Fonctionne-t-elle sur Mac ou Linux ?</summary><p>Non. Seulement Windows 10 et 11, en 64 bits.</p></details>
       <details><summary>Faut-il installer .NET ?</summary><p>Seuls les scripts C# en ont besoin, ainsi que les tutoriels qui en utilisent : installez alors le SDK .NET 10.</p></details>
@@ -125,6 +125,7 @@
       <details><summary>Où sont enregistrés mes projets ?</summary><p>Par défaut dans Documents, sous « PhysicsLab ». Une mise à jour ou une désinstallation ne les supprime pas.</p></details>
       <details><summary>Comment mettre à jour ?</summary><p>Depuis la 1.2.0, le moteur propose lui-même la mise à jour, une fois par jour au plus : un clic sur « Mettre à jour » suffit s'il a été installé avec l'installeur. Pour une copie portable, ou pour une version plus ancienne, téléchargez la nouvelle version sur cette page.</p></details>
       <h2 class="history">Historique des versions</h2>
+      <details><summary><strong>1.2.1</strong> Correctif</summary><p class="date">17 décembre 2026</p><ul><li>Tutoriel « Deux planètes » : l'étape « Une seconde planète » vérifie maintenant aussi l'attraction de Newton.</li><li>La version s'affiche dans le titre de la fenêtre et sur l'écran de chargement.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.2.1">Voir le détail et les fichiers</a></details>
       <details><summary><strong>1.2.0</strong> Mises à jour</summary><p class="date">17 décembre 2026</p><ul><li>Le moteur propose les mises à jour, une fois par jour au plus.</li><li>Installé avec l'installeur, il se met à jour en un clic ; la vérification se coupe dans Préférences.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.2.0">Voir le détail et les fichiers</a></details>
       <details><summary><strong>1.1.0</strong> Signaler un bug</summary><p class="date">17 décembre 2026</p><ul><li>Nouveau menu Aide : raccourcis clavier et « Signaler un bug », avec la version déjà remplie.</li><li>Interface en anglais : les axes des courbes restaient en français.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.1.0">Voir le détail et les fichiers</a></details>
       <details><summary><strong>1.0.2</strong> Première version verrouillée</summary><p class="date">17 décembre 2026</p><ul><li>Les fichiers publiés ne peuvent plus être remplacés après publication.</li><li>L'application est identique à la 1.0.1, au numéro de version près.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.0.2">Voir le détail et les fichiers</a></details>
@@ -137,12 +138,12 @@
     <div class="wrap footer">
       <div class="brand">
         <a class="name" href="index.html"><img src="images/logo.png" alt="" width="32" height="32">PhysicsLab Engine</a>
-        <p>Gratuit, sans revente. Vos scènes et vos scripts restent les vôtres.</p>
+        <p>Gratuit pour tous les usages. Revente interdite.</p>
       </div>
       <nav aria-label="Logiciel">
         <h2>Logiciel</h2>
         <a href="#install">Installation</a>
-        <a href="https://github.com/Noa11-biy/physicslab-engine/blob/main/RELEASE-NOTES-1.2.0.md">Notes de version</a>
+        <a href="https://github.com/Noa11-biy/physicslab-engine/blob/main/RELEASE-NOTES-1.2.1.md">Notes de version</a>
         <a href="https://github.com/Noa11-biy/physicslab-engine">GitHub</a>
       </nav>
       <nav aria-label="Aide">

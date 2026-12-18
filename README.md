@@ -19,7 +19,7 @@
 <p align="center">
   <b><a href="../../releases/latest">Télécharger</a></b> ·
   <a href="#premiers-pas">Premiers pas</a> ·
-  <a href="RELEASE-NOTES-1.2.0.md">Notes de version</a> ·
+  <a href="RELEASE-NOTES-1.2.1.md">Notes de version</a> ·
   <a href="https://noa11-biy.github.io/physicslab-engine/bug.html">Signaler un bug</a> ·
   <a href="README.en.md">English</a>
 </p>
@@ -53,7 +53,7 @@ L'application n'étant pas signée, Windows peut afficher « Windows a protégé
 Après avoir vérifié l'empreinte du fichier, choisissez **Informations complémentaires**, puis **Exécuter quand même**.
 
 ```powershell
-Get-FileHash .\PhysicsLabEngine-1.2.0-setup.exe -Algorithm SHA256
+Get-FileHash .\PhysicsLabEngine-1.2.1-setup.exe -Algorithm SHA256
 ```
 
 La valeur doit correspondre à celle publiée dans `SHA256SUMS.txt`.
@@ -83,8 +83,8 @@ La valeur doit correspondre à celle publiée dans `SHA256SUMS.txt`.
 
 ## Sécurité
 
-Un projet peut contenir du code C#. L'application ne l'exécute qu'après votre accord, et ce code dispose alors des mêmes droits que vous.
-N'accordez votre confiance qu'aux projets dont vous connaissez l'origine. Pour signaler une faille, consultez la [politique de sécurité](SECURITY.md).
+Un projet reçu peut contenir du code C#, qui s'exécute avec vos droits d'utilisateur. Le moteur demande votre accord avant de le lancer : ne l'accordez qu'à un projet dont vous connaissez l'auteur.
+Pour signaler une faille, consultez la [politique de sécurité](SECURITY.md).
 
 ## Licence
 

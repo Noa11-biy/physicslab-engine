@@ -19,7 +19,7 @@
 <p align="center">
   <b><a href="../../releases/latest">Download</a></b> ·
   <a href="#getting-started">Getting started</a> ·
-  <a href="RELEASE-NOTES-1.2.0.md">Release notes</a> ·
+  <a href="RELEASE-NOTES-1.2.1.md">Release notes</a> ·
   <a href="https://noa11-biy.github.io/physicslab-engine/bug-en.html">Report a bug</a> ·
   <a href="README.md">Français</a>
 </p>
@@ -53,7 +53,7 @@ The application is not signed, so Windows may show "Windows protected your PC".
 After checking the file's hash, choose **More info**, then **Run anyway**.
 
 ```powershell
-Get-FileHash .\PhysicsLabEngine-1.2.0-setup.exe -Algorithm SHA256
+Get-FileHash .\PhysicsLabEngine-1.2.1-setup.exe -Algorithm SHA256
 ```
 
 The value must match the one published in `SHA256SUMS.txt`.
@@ -83,8 +83,8 @@ The value must match the one published in `SHA256SUMS.txt`.
 
 ## Security
 
-A project may contain C# code. The application runs it only after you agree, and it then has the same rights as you.
-Trust only projects whose origin you know. To report a vulnerability, see the [security policy](SECURITY.md).
+A project you receive may contain C# code, which runs with your user rights. The engine asks for your agreement before running it: only give it to a project whose author you know.
+To report a vulnerability, see the [security policy](SECURITY.md).
 
 ## License
 
