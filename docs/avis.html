@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <link rel="alternate" hreflang="en" href="feedback.html">
+  <script src="lang.js?v=6152c89b"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Écrire un message, PhysicsLab Engine</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css?v=dba0193d">
+</head>
+<body>
+  <header class="wrap">
+    <a class="name" href="index.html"><img src="images/logo.png" alt="" width="36" height="36">PhysicsLab Engine</a>
+    <nav><a href="feedback.html" lang="en">English</a></nav>
+  </header>
+  <main class="wrap legal">
+    <h1>Écrire un message</h1>
+    <h2>À quoi sert cette page</h2>
+    <p>Une suggestion, une question, un retour sur votre usage : tout message est lu. Pour un bug ou une faille de sécurité, des formulaires dédiés existent plus bas.</p>
+    <h2>Écrire un message</h2>
+    
+    <form id="report" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="c94169fd-b997-4556-b702-100f9f9305b0">
+      <input type="hidden" name="subject" value="PhysicsLab Engine : message">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Type de message<select name="type"><option>Suggestion</option><option>Question</option><option>Retour d'expérience</option><option>Autre</option></select></label>
+      <label>Version de PhysicsLab Engine (facultatif)<input name="version" maxlength="20"></label>
+      <label>Votre message<textarea name="message" required rows="7" maxlength="4000"></textarea></label>
+      <label>Votre adresse e-mail (facultatif)<small>Sans elle, nous ne pourrons pas vous répondre.</small><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+      <p class="note">Pour un bug, utilisez plutôt le <a href="bug.html">formulaire de bug</a>. Pour une faille de sécurité, utilisez la <a href="securite.html">page dédiée</a>. <a href="confidentialite.html">Politique de confidentialité</a></p>
+      <button class="download" type="submit"><span>Envoyer le message</span></button>
+      <p id="status" role="status" data-sending="Envoi en cours…" data-sent="Merci, votre message est envoyé." data-failed="L'envoi a échoué. Votre texte est conservé : réessayez dans un instant."></p>
+    </form>
+  </main>
+  <script src="bug.js?v=00ff1762"></script>
+</body>
+</html>

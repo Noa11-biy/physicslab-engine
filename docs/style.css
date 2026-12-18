@@ -53,7 +53,7 @@ figcaption { margin-top: .6rem; }
 .row:nth-of-type(even) > div { order: 2; }
 .row p { color: var(--muted); }
 .band { background: var(--surface); padding-block: 4.5rem; }
-.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 3rem; margin-top: 2rem; }
+.features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 3rem; margin-top: 2rem; }
 .features p { color: var(--muted); margin: 0; }
 
 .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; margin-top: 2rem; align-items: start; }
@@ -79,8 +79,12 @@ footer { margin-top: 6rem; background: var(--surface); border-top: 1px solid var
 .form-page { max-width: 44rem; padding-top: 3rem; padding-bottom: 4rem; }
 label { display: block; margin-bottom: 1.25rem; font-weight: 500; }
 label small { display: block; font-weight: 400; color: var(--muted); }
-input:not([type="hidden"]), textarea { display: block; width: 100%; margin-top: .35rem; padding: .65rem .8rem; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 400; }
+input:not([type="hidden"]), textarea, select { display: block; width: 100%; margin-top: .35rem; padding: .65rem .8rem; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 400; }
 textarea { resize: vertical; }
+/* la liste déroulante est dessinée par le navigateur : on lui donne les couleurs du site */
+select { accent-color: var(--brand); }
+select option { background: var(--surface); color: var(--ink); }
+select option:checked, select option:hover { background: var(--brand); color: var(--on-brand); }
 .form-page h2 { font-size: 1.15rem; margin-top: 2rem; }
 button.download { border: 0; cursor: pointer; font: inherit; font-weight: 500; }
 button.download:disabled { opacity: .5; cursor: default; }

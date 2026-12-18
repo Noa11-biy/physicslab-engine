@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  
+  <script src="lang.js?v=6152c89b"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send a message, PhysicsLab Engine</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css?v=dba0193d">
+</head>
+<body>
+  <header class="wrap">
+    <a class="name" href="en.html"><img src="images/logo.png" alt="" width="36" height="36">PhysicsLab Engine</a>
+    <nav><a href="avis.html" lang="fr">Français</a></nav>
+  </header>
+  <main class="wrap legal">
+    <h1>Send a message</h1>
+    <h2>What this page is for</h2>
+    <p>A suggestion, a question, how it went for you: every message is read. For a bug or a security vulnerability, dedicated forms exist below.</p>
+    <h2>Send a message</h2>
+    
+    <form id="report" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="c94169fd-b997-4556-b702-100f9f9305b0">
+      <input type="hidden" name="subject" value="PhysicsLab Engine : message">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Type of message<select name="type"><option>Suggestion</option><option>Question</option><option>General feedback</option><option>Other</option></select></label>
+      <label>PhysicsLab Engine version (optional)<input name="version" maxlength="20"></label>
+      <label>Your message<textarea name="message" required rows="7" maxlength="4000"></textarea></label>
+      <label>Your e-mail address (optional)<small>Without it, we cannot answer you.</small><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+      <p class="note">For a bug, use the <a href="bug-en.html">bug form</a> instead. For a security vulnerability, use the <a href="security.html">dedicated page</a>. <a href="privacy.html">Privacy policy</a></p>
+      <button class="download" type="submit"><span>Send the message</span></button>
+      <p id="status" role="status" data-sending="Sending…" data-sent="Thank you, your message has been sent." data-failed="Sending failed. Your text is still here: try again in a moment."></p>
+    </form>
+  </main>
+  <script src="bug.js?v=00ff1762"></script>
+</body>
+</html>

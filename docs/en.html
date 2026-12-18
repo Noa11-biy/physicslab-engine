@@ -11,7 +11,7 @@
   <title>PhysicsLab Engine, 3D physics simulation for Windows</title>
   <meta name="description" content="A free 3D physics simulation editor and engine for Windows.">
   <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="stylesheet" href="style.css?v=c29cfcf0">
+  <link rel="stylesheet" href="style.css?v=dba0193d">
 </head>
 <body>
   <div class="hero">
@@ -27,18 +27,18 @@
       </nav>
     </header>
     <div class="intro wrap">
-      <h1>Build a physics experiment and measure what happens</h1>
-      <p>PhysicsLab Engine is a 3D simulation editor and engine for Windows. Place objects, set forces and fields, press play, read the curves.</p>
+      <h1>Simulate physics in 3D, with measurements to back it up</h1>
+      <p>PhysicsLab Engine combines a scene editor with a calculation engine written for the project. Each tutorial checks its results against a known formula.</p>
       <a class="download" href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.1.0/PhysicsLabEngine-1.1.0-setup.exe"><span>Download for Windows</span><span class="version">1.1.0</span></a>
       <p class="note">Free for Windows 10 and 11. 5.3 MB installer. <a href="https://github.com/Noa11-biy/physicslab-engine/releases/download/v1.1.0/PhysicsLabEngine-1.1.0-portable.zip">Portable version</a></p>
-      <p class="note">The background is a ripple tank: drag the two sources.</p>
+      <p class="note">The background is a ripple tank calculated in your browser: you can drag the two sources.</p>
       <button class="motion" type="button" data-pause="Pause the animations" data-play="Play the animations">Pause the animations</button>
     </div>
   </div>
   <main>
     <div class="wrap editor"><button class="zoom" type="button" aria-label="Enlarge"><img class="shot" src="images/en/curves.jpg" alt="The application's home screen, with tutorials grouped by field" width="1600" height="900"></button></div>
     <section class="wrap">
-      <h2>What you can simulate</h2>
+      <h2>Example simulations</h2>
       <button class="motion" type="button" data-pause="Pause the animations" data-play="Play the animations">Pause the animations</button>
       <div class="showcase">
         <figure><button class="zoom" type="button" aria-label="Enlarge : Young's slits"><video src="videos/young.mp4" poster="images/young.jpg" width="640" height="480" muted loop playsinline preload="none" aria-label="Young's slits"></video></button><figcaption>Young's slits</figcaption></figure>
@@ -51,28 +51,26 @@
     </section>
     <section class="wrap" id="features">
       <div class="row">
-        <div><h2>Start with a tutorial</h2><p>Guided scenes, grouped by field. Each one checks a measurement against the formula that predicts it.</p></div>
-        <button class="zoom" type="button" aria-label="Enlarge : Start with a tutorial"><img class="shot" src="images/en/home.png" alt="" width="1600" height="900" loading="lazy"></button>
+        <div><h2>Guided tutorials</h2><p>Each field, from mechanics to quantum physics, has its guided scenes. Each one compares the measured result with the value the formula gives.</p></div>
+        <button class="zoom" type="button" aria-label="Enlarge : Guided tutorials"><img class="shot" src="images/en/home.png" alt="" width="1600" height="900" loading="lazy"></button>
       </div>
       <div class="row">
-        <div><h2>Measure while the scene runs</h2><p>Curves and profiles are drawn live, at the playback speed you choose.</p></div>
-        <button class="zoom" type="button" aria-label="Enlarge : Measure while the scene runs"><img class="shot" src="images/en/curves.jpg" alt="" width="1600" height="900" loading="lazy"></button>
+        <div><h2>Live measurements</h2><p>Energy, profiles and your own measurements are drawn live in the Curves panel, with a playback speed adjustable from 1/8 to ×8.</p></div>
+        <button class="zoom" type="button" aria-label="Enlarge : Live measurements"><img class="shot" src="images/en/curves.jpg" alt="" width="1600" height="900" loading="lazy"></button>
       </div>
       <div class="row">
-        <div><h2>Keep the periodic table at hand</h2><p>Click an element to see its entry, its electron structure and its atom.</p></div>
-        <button class="zoom" type="button" aria-label="Enlarge : Keep the periodic table at hand"><img class="shot" src="images/en/table.png" alt="" width="1600" height="900" loading="lazy"></button>
+        <div><h2>Scripts in C#, Lua or blocks</h2><p>A script attaches to an object to drive its behaviour. This Lua example holds a ball at a given height: it reads the object's position and velocity, then applies a force at every calculation step.</p></div>
+        <button class="zoom" type="button" aria-label="Enlarge : Scripts in C#, Lua or blocks"><img class="shot" src="images/en/script.png" alt="" width="1600" height="900" loading="lazy"></button>
       </div>
     </section>
     <section class="band">
       <div class="wrap">
-        <h2>What the application does</h2>
+        <h2>Features</h2>
         <div class="features">
-        <div><h3>Scene editor</h3><p>Shapes, hierarchy, joints, fields and gizmos, in a 3D or 2D view.</p></div>
-        <div><h3>Simulation</h3><p>Collisions, springs, gravitation, charges, waves, heat, fluids, plasma and quantum mechanics.</p></div>
-        <div><h3>Measurement</h3><p>Live curves while the scene runs, at the speed you choose.</p></div>
-        <div><h3>Scripting</h3><p>Behaviours in C#, Lua or block graphs, with a built-in console.</p></div>
-        <div><h3>Guided tutorials</h3><p>Each one checks a measurement against the formula that predicts it.</p></div>
-        <div><h3>Export</h3><p>A scene becomes a standalone program you can pass on.</p></div>
+        <div><h3>Scene editor</h3><p>Shapes, object hierarchy and joints (spring, rod, ball joint, hinge), with move, rotate and scale tools in a 3D or 2D view.</p></div>
+        <div><h3>Physics</h3><p>Rigid bodies and collisions, gravitation, electric and magnetic fields, waves, heat, fluids, plasma and quantum mechanics.</p></div>
+        <div><h3>Scripts</h3><p>C#, Lua or block graphs, with a built-in console for testing commands.</p></div>
+        <div><h3>Export</h3><p>A scene can be exported as a standalone program. C# scripts then need .NET on the computer that runs it.</p></div>
         </div>
       </div>
     </section>
@@ -119,17 +117,17 @@
     </section>
     <section class="wrap narrow" id="faq">
       <h2>Frequently asked questions</h2>
-      <details><summary>Is it really free?</summary><p>Yes. The application may not be resold, and neither may exported games that contain it. Your scenes and scripts remain yours.</p></details>
-      <details><summary>Can I use it in class or at work?</summary><p>Yes, freely, for personal, school or professional use.</p></details>
-      <details><summary>Does it run on Mac or Linux?</summary><p>No, only on 64-bit Windows 10 and 11.</p></details>
-      <details><summary>Do I need .NET?</summary><p>Only for C# scripts and the tutorials that use them: you then need the .NET 10 SDK.</p></details>
-      <details><summary>Does the application collect data?</summary><p>No. It has no account, no advertising and no telemetry.</p></details>
+      <details><summary>Is the application free?</summary><p>Yes. It may not be resold, and neither may the exported games that contain it. Your scenes and scripts are yours.</p></details>
+      <details><summary>Can I use it in class or at work?</summary><p>Yes, for personal, school or professional use.</p></details>
+      <details><summary>Does it run on Mac or Linux?</summary><p>No. Only 64-bit Windows 10 and 11.</p></details>
+      <details><summary>Do I need .NET?</summary><p>Only C# scripts need it, and the tutorials that use them: install the .NET 10 SDK then.</p></details>
+      <details><summary>Does the application collect data?</summary><p>No: no account, no advertising, no telemetry.</p></details>
       <details><summary>Where are my projects saved?</summary><p>By default in Documents, under “PhysicsLab”. Updating or uninstalling does not delete them.</p></details>
       <details><summary>How do I update?</summary><p>Download the new version and run the installer over the old one.</p></details>
       <h2 class="history">Version history</h2>
       <details><summary><strong>1.1.0</strong> Report a bug</summary><p class="date">17 December 2026</p><ul><li>New Help menu: keyboard shortcuts and “Report a bug”, with the version already filled in.</li><li>English interface: curve axis names stayed in French.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.1.0">Full details and files</a></details>
       <details><summary><strong>1.0.2</strong> First locked release</summary><p class="date">17 December 2026</p><ul><li>Published files can no longer be replaced after publication.</li><li>The application is identical to 1.0.1 apart from the version number.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.0.2">Full details and files</a></details>
-      <details><summary><strong>1.0.1</strong> Formal French</summary><p class="date">17 December 2026</p><ul><li>The French interface and tutorials now use formal address.</li><li>Terms of use reworded, with no change in substance.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.0.1">Full details and files</a></details>
+      <details><summary><strong>1.0.1</strong> French texts</summary><p class="date">17 December 2026</p><ul><li>The French interface and tutorials switch to formal address.</li><li>Terms of use reworded, with no change in substance.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.0.1">Full details and files</a></details>
       <details><summary><strong>1.0.0</strong> First public release</summary><p class="date">17 December 2026</p><ul><li>Scene editor, 3D and 2D views.</li><li>Physics written for the project: collisions, gravitation, waves, heat, fluids, plasma, quantum mechanics.</li><li>Guided tutorials, behaviours in C#, Lua or block graphs, game export.</li><li>Interactive periodic table; French and English.</li></ul><a href="https://github.com/Noa11-biy/physicslab-engine/releases/tag/v1.0.0">Full details and files</a></details>
     </section>
   </main>
@@ -151,6 +149,7 @@
         <a href="#faq">FAQ</a>
         <a href="bug-en.html">Report a bug</a>
         <a href="security.html">Report a security vulnerability</a>
+        <a href="feedback.html">Send a message</a>
         <a href="mailto:physicslab.engine@outlook.com">physicslab.engine@outlook.com</a>
       </nav>
       <nav aria-label="Legal">

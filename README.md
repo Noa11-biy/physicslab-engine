@@ -5,8 +5,8 @@
 <h1 align="center">PhysicsLab Engine</h1>
 
 <p align="center">
-  Éditeur et moteur de simulation physique en 3D pour Windows.<br>
-  Construisez une scène, lancez-la, mesurez ce qui se passe.
+  Simulez la physique en 3D, mesures à l'appui :<br>
+  un éditeur de scènes et son moteur de calcul, pour Windows.
 </p>
 
 <p align="center">
@@ -28,17 +28,17 @@
 
 ## Fonctionnalités
 
-- **Éditeur de scène** : formes, hiérarchie, liaisons, champs, gizmos, vues 3D et 2D.
-- **Simulation** : collisions, ressorts et charnières, gravitation, charges, ondes, chaleur, fluides, plasma, quantique.
-- **Mesure** : courbes en direct pendant la lecture, vitesse de simulation réglable.
-- **Scripts** : comportements en C#, en Lua ou en graphes de blocs, avec console intégrée.
-- **Export** : une scène devient un programme autonome.
-- **Tutoriels guidés**, qui confrontent chacun une mesure à sa formule.
-- **Tableau périodique** interactif, interface en français ou en anglais, thème sombre ou clair.
+- **Éditeur de scène** : formes, hiérarchie d'objets et liaisons (ressort, tige, rotule, charnière), avec des outils de déplacement, de rotation et d'échelle en vue 3D ou 2D.
+- **Physique** : corps rigides et collisions, gravitation, charges et champs électromagnétiques, ondes, chaleur, fluides, plasma et mécanique quantique.
+- **Tutoriels guidés** : chaque scène compare le résultat mesuré à la valeur que donne la formule.
+- **Mesures en direct** : les courbes se tracent pendant la lecture, avec une vitesse réglable de 1/8 à ×8.
+- **Scripts** en C#, en Lua ou en graphes de blocs, avec une console intégrée pour tester des commandes.
+- **Export** : une scène s'exporte en programme autonome. Les scripts C# demandent alors .NET sur l'ordinateur qui l'exécute.
+- Interface en français et en anglais, thème sombre ou clair.
 
-| Interférences | Écoulement | Tableau périodique |
+| Interférences | Écoulement | Script Lua |
 |:---:|:---:|:---:|
-| ![Fentes de Young](images/waves.png) | ![Sillage derrière un cylindre](images/fluid.png) | ![Fiche du fer](images/table.png) |
+| ![Fentes de Young](images/waves.png) | ![Sillage derrière un cylindre](images/fluid.png) | ![Éditeur de script](images/script.png) |
 
 ## Installation
 

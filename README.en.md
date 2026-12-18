@@ -5,8 +5,8 @@
 <h1 align="center">PhysicsLab Engine</h1>
 
 <p align="center">
-  A 3D physics simulation editor and engine for Windows.<br>
-  Build a scene, run it, measure what happens.
+  Simulate physics in 3D, with measurements to back it up:<br>
+  a scene editor and its calculation engine, for Windows.
 </p>
 
 <p align="center">
@@ -28,17 +28,17 @@
 
 ## Features
 
-- **Scene editor**: shapes, hierarchy, joints, fields, gizmos, 3D and 2D views.
-- **Simulation**: collisions, springs and hinges, gravitation, charges, waves, heat, fluids, plasma, quantum mechanics.
-- **Measurement**: live curves while the scene runs, adjustable simulation speed.
-- **Scripting**: C#, Lua or block graphs, with a built-in console.
-- **Export**: turn a scene into a standalone program.
-- **Guided tutorials**, each checking a measurement against its formula.
-- **Interactive periodic table**, French or English interface, dark or light theme.
+- **Scene editor**: shapes, object hierarchy and joints (spring, rod, ball joint, hinge), with move, rotate and scale tools in a 3D or 2D view.
+- **Physics**: rigid bodies and collisions, gravitation, electric and magnetic fields, waves, heat, fluids, plasma and quantum mechanics.
+- **Guided tutorials**: each scene compares the measured result with the value the formula gives.
+- **Live measurements**: curves are drawn while the scene runs, with a playback speed adjustable from 1/8 to ×8.
+- **Scripts** in C#, Lua or block graphs, with a built-in console for testing commands.
+- **Export**: a scene can be exported as a standalone program. C# scripts then need .NET on the computer that runs it.
+- French and English interface, dark or light theme.
 
-| Interference | Flow | Periodic table |
+| Interference | Flow | Lua script |
 |:---:|:---:|:---:|
-| ![Young's slits](images/en/waves.png) | ![Wake behind a cylinder](images/en/fluid.png) | ![Iron](images/en/table.png) |
+| ![Young's slits](images/en/waves.png) | ![Wake behind a cylinder](images/en/fluid.png) | ![Script editor](images/en/script.png) |
 
 ## Installation
 
